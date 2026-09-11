@@ -1,1 +1,6 @@
-Welcome to the legion wiki!
+# Welcome to the legion wiki!
+
+
+aLGUN TEXTO DE RELLENO 
+
+## sUBTITULO
